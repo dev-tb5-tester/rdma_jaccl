@@ -1,0 +1,26 @@
+{
+    "backend": "jaccl",
+    "envs": [],
+    "hosts": [
+        {
+            "ssh": "rank_0",
+            "ips": [
+                "192.168.50.20"
+            ],
+            "rdma": [
+                null,
+                "rdma_en5"
+            ]
+        },
+        {
+            "ssh": "rank_1",
+            "ips": [
+                "192.168.50.31"
+            ],
+            "rdma": [
+                "rdma_en3",
+                null
+            ]
+        }
+    ]
+}

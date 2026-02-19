@@ -1,0 +1,6 @@
+    device          	   node GUID
+    ------          	----------------
+    rdma_en2        	d0f46dc0727aac05
+    rdma_en3        	d1f46dc0727aac05
+    rdma_en4        	d2f46dc0727aac05
+    rdma_en5        	d3f46dc0727aac05
